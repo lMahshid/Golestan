@@ -1,0 +1,30 @@
+@keyframes rtl{
+from{
+ transform: translate3d(100%, 0, 0);
+     opacity: 0;   
+}
+to{
+transform: none;
+      opacity: 1; 
+}
+}
+.rtl{
+      animation: rtl 2s ease-out ;
+      animation-fill-mode: forwards;
+}
+
+
+@keyframes ttb{
+from{
+ transform: translate3d(0, -100%, 0);
+     opacity: 0;   
+}
+to{
+transform: none;
+      opacity: 1; 
+}
+}
+.ttb{
+      animation: ttb 2s ease-out ;
+      animation-fill-mode: forwards;
+}

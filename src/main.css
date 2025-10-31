@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@import "./components/Header/header.css";
+@import "./components/Center/center.css";
+@font-face {
+    font-family: IranSansLight;
+    src: url(./Font/IRANSans-Light.ttf);
+      src: url(./Font/IRANSans-Light.eot);
+        src: url(./Font/IRANSans-Light.woff);
+          src: url(./Font/IRANSans-Light.woff2);
+  
+    
+}
+.IranS{
+    font-family: IranSansLight;
+}
+.text-red{
+  color: #FF0000;
+}
+.bg-red{
+  background: #FF0000;
+}
+.text{
+  color: #002021;
+}
+.text-gray{
+  color: #a1a5a8;
+}
